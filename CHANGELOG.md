@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 0.11.0 - 2026-12-10
+
+### Breaking changes
+
+- The default JSON codec is now `Jason` instead of `Poison`. Set `config :elastix, json_codec: Poison` to keep the old behaviour.
+- The deprecated `:poison_options` config is no longer read; use `:json_options` instead.
+- `retry` is no longer a runtime dependency.
+
+### Changes
+
+- Support HTTPoison 3.x (and therefore hackney 4.x) alongside HTTPoison 2.x.
+- Update dependencies and format the codebase with Styler.
+
 ## 0.10.0 - 2021-05-20
 
 - Documentation changes
